@@ -10,8 +10,8 @@ export const Header = () => {
           position: "fixed",
           zIndex: 2,
           top: 0,
-          left: 200,
-          right: 200,
+          left: 130,
+          right: 130,
         }}
       ></div>
       <div
