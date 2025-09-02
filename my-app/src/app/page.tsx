@@ -19,26 +19,6 @@ export default function Home() {
     return 0
   }
 
-  const Wrapper = ({children}: {children: React.ReactNode}) => {
-    if (selectedTab === TABS[0]) {
-      return (
-        <div style={{
-          backgroundImage: "url(/sprite.png)",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          backgroundRepeat: "no-repeat",
-          minHeight: "100%",
-          opacity: getOpacity(),
-          transition: "opacity 0,8s"
-          }}>
-        {children}
-      </div>
-      )
-    }
-
-    return <>{children}</>
-  }
-
   return (
     <div style={{
     backgroundImage: "url(/background.png)",

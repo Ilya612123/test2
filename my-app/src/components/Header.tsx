@@ -1,8 +1,17 @@
-import HeaderIcon from "../../public/headerIcon.svg"
 import Image from "next/image";
 
 export const Header = () => {
     return (
+        <>
+        <div style={{
+                    height: 76,
+                    backgroundColor: "#0A0A0A",
+                    position: 'fixed',
+                    zIndex: 2,
+                    top: 0,
+                    left: 200,
+                    right: 200
+                }}></div>
         <div style={{
             position: 'fixed',
             left: 16, 
@@ -34,5 +43,6 @@ export const Header = () => {
                 </div>
             </div>
             </div>
+            </>
     )
 }

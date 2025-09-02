@@ -2,15 +2,12 @@ import Image from "next/image";
 
 export const Title = () => {
     return (
-        <div style={{
-            zIndex: 1,
-            marginTop: 40 + 76,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            textAlign: "center",
-            paddingBottom: 24
-        }}>
+       <div style={{
+          display: 'flex',
+            justifyContent: 'center',
+            flexDirection: 'column',
+            marginBottom: 25
+       }}>
             <div style={{
                 color: "#19ECB7", 
                 fontSize: 24
@@ -21,7 +18,8 @@ export const Title = () => {
              <div style={{
                 fontSize: 64,
                 display: "flex",
-                alignItems: 'center'
+                alignItems: 'center',
+                justifyContent: 'center',
             }}>
                 <div style={{ 
                     width: 80, 
@@ -42,6 +40,6 @@ export const Title = () => {
                     marginLeft: 9
                 }}>Auto Trading!</div>
             </div>
-        </div>
+       </div>
     )
 }
