@@ -5,7 +5,7 @@ export const CreateAutoBot = () => {
         <div style={{
             display: "flex",
             justifyContent: "center",
-            marginTop: 24
+            paddingBottom: 36
         }}>
         <div style={{
             display: 'flex', 
@@ -16,7 +16,8 @@ export const CreateAutoBot = () => {
             borderRadius: 8, 
             alignContent: 'center', 
             alignItems: 'center', 
-            justifyContent: "space-around"
+            justifyContent: "space-around",
+            cursor: "pointer"
         }}>
             <div style={{
                 display: 'flex'

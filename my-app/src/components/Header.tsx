@@ -4,7 +4,7 @@ import Image from "next/image";
 export const Header = () => {
     return (
         <div style={{
-            position: 'absolute',
+            position: 'fixed',
             left: 16, 
             right: 16,
             zIndex: 2,

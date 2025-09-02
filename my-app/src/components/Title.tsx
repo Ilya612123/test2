@@ -9,6 +9,7 @@ export const Title = () => {
             flexDirection: "column",
             alignItems: "center",
             textAlign: "center",
+            paddingBottom: 24
         }}>
             <div style={{
                 color: "#19ECB7", 
@@ -19,7 +20,6 @@ export const Title = () => {
             }}>Let agents cut noise in</div>
              <div style={{
                 fontSize: 64,
-              //  flexDirection: "row",
                 display: "flex",
                 alignItems: 'center'
             }}>
