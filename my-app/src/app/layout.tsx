@@ -6,10 +6,10 @@ const SuisseIntlRegular = localFont({
     {
       path: "/suisse-intl-regular.ttf",
       weight: "400",
-      style: "normal"
-    }
-  ]
-})
+      style: "normal",
+    },
+  ],
+});
 
 export default function RootLayout({
   children,
@@ -18,9 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={SuisseIntlRegular.className}>
-        {children}
-      </body>
+      <body className={SuisseIntlRegular.className}>{children}</body>
     </html>
   );
 }

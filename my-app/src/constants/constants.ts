@@ -1,1 +1,1 @@
-export const TABS = ["Filter", "Strategy", "Auto"]
+export const TABS = ["Filter", "Strategy", "Auto"];
